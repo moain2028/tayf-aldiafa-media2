@@ -1,0 +1,383 @@
+{
+  "total_logos": 29,
+  "canvas": "480x200",
+  "logos": [
+    {
+      "slug": "saudi-aramco",
+      "name_ar": "أرامكو السعودية",
+      "name_en": "Saudi Aramco",
+      "sector": "الطاقة والمعارض",
+      "status": "ok",
+      "files": {
+        "color_png": "color-png/saudi-aramco.png",
+        "color_webp": "color-webp/saudi-aramco.webp",
+        "white_webp": "white-webp/saudi-aramco.webp",
+        "gold_webp": "gold-webp/saudi-aramco.webp"
+      }
+    },
+    {
+      "slug": "al-ahsa-dev-authority",
+      "name_ar": "هيئة تطوير الأحساء",
+      "name_en": "Al Ahsa Development Authority",
+      "sector": "حكومي وتطوير",
+      "status": "ok",
+      "files": {
+        "color_png": "color-png/al-ahsa-dev-authority.png",
+        "color_webp": "color-webp/al-ahsa-dev-authority.webp",
+        "white_webp": "white-webp/al-ahsa-dev-authority.webp",
+        "gold_webp": "gold-webp/al-ahsa-dev-authority.webp"
+      }
+    },
+    {
+      "slug": "sar-railways",
+      "name_ar": "الخطوط الحديدية السعودية (سار)",
+      "name_en": "Saudi Arabia Railways (SAR)",
+      "sector": "النقل والسكك الحديدية",
+      "status": "ok",
+      "files": {
+        "color_png": "color-png/sar-railways.png",
+        "color_webp": "color-webp/sar-railways.webp",
+        "white_webp": "white-webp/sar-railways.webp",
+        "gold_webp": "gold-webp/sar-railways.webp"
+      }
+    },
+    {
+      "slug": "nhc-housing",
+      "name_ar": "الشركة الوطنية للإسكان (NHC)",
+      "name_en": "National Housing Company (NHC)",
+      "sector": "التطوير العقاري",
+      "status": "ok",
+      "files": {
+        "color_png": "color-png/nhc-housing.png",
+        "color_webp": "color-webp/nhc-housing.webp",
+        "white_webp": "white-webp/nhc-housing.webp",
+        "gold_webp": "gold-webp/nhc-housing.webp"
+      }
+    },
+    {
+      "slug": "roshn",
+      "name_ar": "روشن",
+      "name_en": "ROSHN",
+      "sector": "التطوير العقاري",
+      "status": "ok",
+      "files": {
+        "color_png": "color-png/roshn.png",
+        "color_webp": "color-webp/roshn.webp",
+        "white_webp": "white-webp/roshn.webp",
+        "gold_webp": "gold-webp/roshn.webp"
+      }
+    },
+    {
+      "slug": "alinma-bank",
+      "name_ar": "مصرف الإنماء",
+      "name_en": "Alinma Bank",
+      "sector": "البنوك والمالية",
+      "status": "ok",
+      "files": {
+        "color_png": "color-png/alinma-bank.png",
+        "color_webp": "color-webp/alinma-bank.webp",
+        "white_webp": "white-webp/alinma-bank.webp",
+        "gold_webp": "gold-webp/alinma-bank.webp"
+      }
+    },
+    {
+      "slug": "saudi-tadawul",
+      "name_ar": "مجموعة تداول السعودية",
+      "name_en": "Saudi Tadawul Group",
+      "sector": "السوق المالية",
+      "status": "ok",
+      "files": {
+        "color_png": "color-png/saudi-tadawul.png",
+        "color_webp": "color-webp/saudi-tadawul.webp",
+        "white_webp": "white-webp/saudi-tadawul.webp",
+        "gold_webp": "gold-webp/saudi-tadawul.webp"
+      }
+    },
+    {
+      "slug": "federation-saudi-chambers",
+      "name_ar": "اتحاد الغرف السعودية",
+      "name_en": "Federation of Saudi Chambers",
+      "sector": "حكومي وغرف تجارية",
+      "status": "ok",
+      "files": {
+        "color_png": "color-png/federation-saudi-chambers.png",
+        "color_webp": "color-webp/federation-saudi-chambers.webp",
+        "white_webp": "white-webp/federation-saudi-chambers.webp",
+        "gold_webp": "gold-webp/federation-saudi-chambers.webp"
+      }
+    },
+    {
+      "slug": "sami-defense",
+      "name_ar": "سامي للإلكترونيات المتقدمة (SAMI)",
+      "name_en": "SAMI Advanced Electronics",
+      "sector": "الصناعات الدفاعية والتقنية",
+      "status": "ok",
+      "files": {
+        "color_png": "color-png/sami-defense.png",
+        "color_webp": "color-webp/sami-defense.webp",
+        "white_webp": "white-webp/sami-defense.webp",
+        "gold_webp": "gold-webp/sami-defense.webp"
+      }
+    },
+    {
+      "slug": "kfupm",
+      "name_ar": "جامعة الملك فهد للبترول والمعادن",
+      "name_en": "KFUPM",
+      "sector": "التعليم العالي",
+      "status": "ok",
+      "files": {
+        "color_png": "color-png/kfupm.png",
+        "color_webp": "color-webp/kfupm.webp",
+        "white_webp": "white-webp/kfupm.webp",
+        "gold_webp": "gold-webp/kfupm.webp"
+      }
+    },
+    {
+      "slug": "marafiq",
+      "name_ar": "مرافق (MARAFIQ)",
+      "name_en": "MARAFIQ",
+      "sector": "الطاقة والمرافق",
+      "status": "ok",
+      "files": {
+        "color_png": "color-png/marafiq.png",
+        "color_webp": "color-webp/marafiq.webp",
+        "white_webp": "white-webp/marafiq.webp",
+        "gold_webp": "gold-webp/marafiq.webp"
+      }
+    },
+    {
+      "slug": "alfanar",
+      "name_ar": "الفنار (alfanar)",
+      "name_en": "alfanar",
+      "sector": "الصناعة والكهرباء",
+      "status": "ok",
+      "files": {
+        "color_png": "color-png/alfanar.png",
+        "color_webp": "color-webp/alfanar.webp",
+        "white_webp": "white-webp/alfanar.webp",
+        "gold_webp": "gold-webp/alfanar.webp"
+      }
+    },
+    {
+      "slug": "ades-holding",
+      "name_ar": "أديس القابضة (ADES)",
+      "name_en": "ADES Holding",
+      "sector": "الطاقة والحفر",
+      "status": "ok",
+      "files": {
+        "color_png": "color-png/ades-holding.png",
+        "color_webp": "color-webp/ades-holding.webp",
+        "white_webp": "white-webp/ades-holding.webp",
+        "gold_webp": "gold-webp/ades-holding.webp"
+      }
+    },
+    {
+      "slug": "ajdan",
+      "name_ar": "أجدان للتطوير العقاري",
+      "name_en": "AJDAN",
+      "sector": "التطوير العقاري",
+      "status": "ok",
+      "files": {
+        "color_png": "color-png/ajdan.png",
+        "color_webp": "color-webp/ajdan.webp",
+        "white_webp": "white-webp/ajdan.webp",
+        "gold_webp": "gold-webp/ajdan.webp"
+      }
+    },
+    {
+      "slug": "nahdi-medical",
+      "name_ar": "شركة النهدي الطبية",
+      "name_en": "Nahdi Medical Company",
+      "sector": "الرعاية الصحية",
+      "status": "ok",
+      "files": {
+        "color_png": "color-png/nahdi-medical.png",
+        "color_webp": "color-webp/nahdi-medical.webp",
+        "white_webp": "white-webp/nahdi-medical.webp",
+        "gold_webp": "gold-webp/nahdi-medical.webp"
+      }
+    },
+    {
+      "slug": "najiz",
+      "name_ar": "ناجز — مركز الخدمات",
+      "name_en": "Najiz",
+      "sector": "حكومي وخدمات عدلية",
+      "status": "ok",
+      "files": {
+        "color_png": "color-png/najiz.png",
+        "color_webp": "color-webp/najiz.webp",
+        "white_webp": "white-webp/najiz.webp",
+        "gold_webp": "gold-webp/najiz.webp"
+      }
+    },
+    {
+      "slug": "al-ojaimi-holding",
+      "name_ar": "العجيمي القابضة",
+      "name_en": "Al Ojaimi Holding",
+      "sector": "الصناعة والطاقة",
+      "status": "ok",
+      "files": {
+        "color_png": "color-png/al-ojaimi-holding.png",
+        "color_webp": "color-webp/al-ojaimi-holding.webp",
+        "white_webp": "white-webp/al-ojaimi-holding.webp",
+        "gold_webp": "gold-webp/al-ojaimi-holding.webp"
+      }
+    },
+    {
+      "slug": "asry",
+      "name_ar": "أسري لبناء وإصلاح السفن",
+      "name_en": "ASRY",
+      "sector": "الصناعات البحرية",
+      "status": "ok",
+      "files": {
+        "color_png": "color-png/asry.png",
+        "color_webp": "color-webp/asry.webp",
+        "white_webp": "white-webp/asry.webp",
+        "gold_webp": "gold-webp/asry.webp"
+      }
+    },
+    {
+      "slug": "al-qaryan-group",
+      "name_ar": "مجموعة القريان",
+      "name_en": "Al Qaryan Group",
+      "sector": "الصناعة والتجارة",
+      "status": "ok",
+      "files": {
+        "color_png": "color-png/al-qaryan-group.png",
+        "color_webp": "color-webp/al-qaryan-group.webp",
+        "white_webp": "white-webp/al-qaryan-group.webp",
+        "gold_webp": "gold-webp/al-qaryan-group.webp"
+      }
+    },
+    {
+      "slug": "bci-chemicals",
+      "name_ar": "الصناعات الكيميائية الأساسية (BCI)",
+      "name_en": "Basic Chemical Industries (BCI)",
+      "sector": "الصناعات الكيميائية",
+      "status": "ok",
+      "files": {
+        "color_png": "color-png/bci-chemicals.png",
+        "color_webp": "color-webp/bci-chemicals.webp",
+        "white_webp": "white-webp/bci-chemicals.webp",
+        "gold_webp": "gold-webp/bci-chemicals.webp"
+      }
+    },
+    {
+      "slug": "ali-zaid-al-quraishi",
+      "name_ar": "شركة علي زيد القريشي وإخوانه",
+      "name_en": "Ali Zaid Al Quraishi & Brothers",
+      "sector": "المجموعات التجارية",
+      "status": "ok",
+      "files": {
+        "color_png": "color-png/ali-zaid-al-quraishi.png",
+        "color_webp": "color-webp/ali-zaid-al-quraishi.webp",
+        "white_webp": "white-webp/ali-zaid-al-quraishi.webp",
+        "gold_webp": "gold-webp/ali-zaid-al-quraishi.webp"
+      }
+    },
+    {
+      "slug": "sail-marine",
+      "name_ar": "سيل — الأعمال البحرية للخدمات البيئية",
+      "name_en": "SAIL Marine Operations",
+      "sector": "الخدمات البحرية والبيئية",
+      "status": "ok",
+      "files": {
+        "color_png": "color-png/sail-marine.png",
+        "color_webp": "color-webp/sail-marine.webp",
+        "white_webp": "white-webp/sail-marine.webp",
+        "gold_webp": "gold-webp/sail-marine.webp"
+      }
+    },
+    {
+      "slug": "al-hajry-overseas",
+      "name_ar": "الهاجري لما وراء البحار",
+      "name_en": "Al-Hajry Overseas",
+      "sector": "المقاولات والصناعة",
+      "status": "ok",
+      "files": {
+        "color_png": "color-png/al-hajry-overseas.png",
+        "color_webp": "color-webp/al-hajry-overseas.webp",
+        "white_webp": "white-webp/al-hajry-overseas.webp",
+        "gold_webp": "gold-webp/al-hajry-overseas.webp"
+      }
+    },
+    {
+      "slug": "gulf-makers",
+      "name_ar": "صناع الخليج",
+      "name_en": "GULF MAKERS",
+      "sector": "البناء والتصنيع",
+      "status": "ok",
+      "files": {
+        "color_png": "color-png/gulf-makers.png",
+        "color_webp": "color-webp/gulf-makers.webp",
+        "white_webp": "white-webp/gulf-makers.webp",
+        "gold_webp": "gold-webp/gulf-makers.webp"
+      }
+    },
+    {
+      "slug": "wolffkran",
+      "name_ar": "ولفكران (WOLFFKRAN)",
+      "name_en": "WOLFFKRAN",
+      "sector": "المعدات والإنشاءات",
+      "status": "ok",
+      "files": {
+        "color_png": "color-png/wolffkran.png",
+        "color_webp": "color-webp/wolffkran.webp",
+        "white_webp": "white-webp/wolffkran.webp",
+        "gold_webp": "gold-webp/wolffkran.webp"
+      }
+    },
+    {
+      "slug": "bin-sultan-halls",
+      "name_ar": "بن سلطان للضيافة والقاعات",
+      "name_en": "Bin Sultan Hospitality",
+      "sector": "القاعات والضيافة",
+      "status": "ok",
+      "files": {
+        "color_png": "color-png/bin-sultan-halls.png",
+        "color_webp": "color-webp/bin-sultan-halls.webp",
+        "white_webp": "white-webp/bin-sultan-halls.webp",
+        "gold_webp": "gold-webp/bin-sultan-halls.webp"
+      }
+    },
+    {
+      "slug": "tom-ford",
+      "name_ar": "توم فورد",
+      "name_en": "Tom Ford",
+      "sector": "العطور والأزياء الفاخرة",
+      "status": "ok",
+      "files": {
+        "color_png": "color-png/tom-ford.png",
+        "color_webp": "color-webp/tom-ford.webp",
+        "white_webp": "white-webp/tom-ford.webp",
+        "gold_webp": "gold-webp/tom-ford.webp"
+      }
+    },
+    {
+      "slug": "foot-locker",
+      "name_ar": "فوت لوكر",
+      "name_en": "Foot Locker",
+      "sector": "التجزئة العالمية",
+      "status": "ok",
+      "files": {
+        "color_png": "color-png/foot-locker.png",
+        "color_webp": "color-webp/foot-locker.webp",
+        "white_webp": "white-webp/foot-locker.webp",
+        "gold_webp": "gold-webp/foot-locker.webp"
+      }
+    },
+    {
+      "slug": "caribou-coffee",
+      "name_ar": "كاريبو كوفي",
+      "name_en": "Caribou Coffee",
+      "sector": "المقاهي والضيافة",
+      "status": "ok",
+      "files": {
+        "color_png": "color-png/caribou-coffee.png",
+        "color_webp": "color-webp/caribou-coffee.webp",
+        "white_webp": "white-webp/caribou-coffee.webp",
+        "gold_webp": "gold-webp/caribou-coffee.webp"
+      }
+    }
+  ]
+}

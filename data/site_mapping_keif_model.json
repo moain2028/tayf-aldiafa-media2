@@ -1,0 +1,682 @@
+{
+  "benchmark_architecture": "keifaldiafa.com -> tayfaldiafa.com",
+  "summary": {
+    "total_ready_web_images": 313,
+    "total_isolated_review_images": 45,
+    "total_official_partner_logos": 18,
+    "total_verified_partners_text": 37
+  },
+  "sections": {
+    "hero": {
+      "route": "/",
+      "keif_equivalent": "الهيرو الرئيسي",
+      "folders": [
+        "web/hero",
+        "web/hospitality-corners"
+      ],
+      "recommended_picks": [
+        {
+          "file": "web/hero/wide-luxury-gold-saudi-hospitality-booth-hero-msg-30874.webp",
+          "title_ar": "ركن الضيافة السعودية الفاخر بتصميم ذهبي مضاء ودلال وأباريق شاي للفعاليات الكبرى",
+          "alt_ar": "لقطة عريضة لركن ضيافة سعودي ذهبي مضاء بالدلال وأباريق الشاي والتمور",
+          "category": "hero",
+          "brands": []
+        },
+        {
+          "file": "web/hero/luxury-dark-table-teapots-golden-dallah-hero-msg-30783.webp",
+          "title_ar": "طاولة ضيافة فاخرة بدلة ذهبية وأباريق شاي ومباخر",
+          "alt_ar": "طاولة ضيافة فاخرة تضم دلة قهوة ذهبية وستة أباريق شاي زجاجية ومبخرتين ذهبيتين وتمر",
+          "category": "hero",
+          "brands": []
+        },
+        {
+          "file": "web/staff/hospitality-team-lined-up-royal-hall-msg-30754.webp",
+          "title_ar": "فريق الضيافة بالزي الموحد في قاعة استقبال رسمية",
+          "alt_ar": "صف من مضيفي القهوة السعودية بالزي الأسود المطرز داخل قاعة فاخرة",
+          "category": "staff",
+          "brands": []
+        },
+        {
+          "file": "web/hospitality-corners/evening-outdoor-tea-dates-hospitality-table-msg-30769.webp",
+          "title_ar": "ركن ضيافة مسائي للشاي والتمور",
+          "alt_ar": "طاولة ضيافة خارجية مسائية تضم أباريق شاي زجاجية وأطباق تمر فاخرة",
+          "category": "hospitality-corners",
+          "brands": []
+        },
+        {
+          "file": "web/hospitality-corners/grand-saudi-hospitality-booth-flags-server-msg-30815.webp",
+          "title_ar": "ركن الضيافة السعودية الملكي المزين بأعلام المملكة وطاقم التقديم الرسمي",
+          "alt_ar": "ركن ضيافة فاخر مزين بأعلام السعودية وأباريق شاي زجاجية ودلال ذهبية",
+          "category": "hospitality-corners",
+          "brands": []
+        }
+      ]
+    },
+    "who_we_serve": {
+      "route": "/#who-we-serve & /munasabat/",
+      "keif_equivalent": "لمن نخدم (الجهات الحكومية / الشركات / المناسبات الخاصة)",
+      "cards": {
+        "government": [
+          {
+            "file": "web/corporate-events/corporate-event-palm-dates-table-two-servers-msg-30830.webp",
+            "title_ar": "ضيافة جهات رسمية وشركات بطاولة تمور فاخرة",
+            "alt_ar": "مضيفان خلف طاولة ضيافة بمجسم نخلة تمر وحلويات في مقر رسمي",
+            "category": "corporate-events",
+            "brands": []
+          },
+          {
+            "file": "web/corporate-events/al-ahsa-development-authority-hospitality-team-msg-31802.webp",
+            "title_ar": "تقديم الضيافة السعودية في فعالية هيئة تطوير الأحساء",
+            "alt_ar": "ثلاثة موظفي ضيافة سعوديين خلف طاولة ضيافة هيئة تطوير الأحساء بالقهوة والتمور",
+            "category": "corporate-events",
+            "brands": [
+              "هيئة تطوير الأحساء"
+            ]
+          },
+          {
+            "file": "web/corporate-events/four-servers-al-ahsa-authority-event-wide-msg-31805.webp",
+            "title_ar": "فريق الضيافة السعودية خلال فعالية هيئة تطوير الأحساء",
+            "alt_ar": "أربعة موظفي ضيافة سعوديين في ركن ضيافة هيئة تطوير الأحساء",
+            "category": "corporate-events",
+            "brands": [
+              "هيئة تطوير الأحساء"
+            ]
+          }
+        ],
+        "corporate_and_exhibitions": [
+          {
+            "file": "web/corporate-events/corporate-event-palm-dates-table-two-servers-msg-30830.webp",
+            "title_ar": "ضيافة جهات رسمية وشركات بطاولة تمور فاخرة",
+            "alt_ar": "مضيفان خلف طاولة ضيافة بمجسم نخلة تمر وحلويات في مقر رسمي",
+            "category": "corporate-events",
+            "brands": []
+          },
+          {
+            "file": "web/corporate-events/al-ahsa-development-authority-hospitality-team-msg-31802.webp",
+            "title_ar": "تقديم الضيافة السعودية في فعالية هيئة تطوير الأحساء",
+            "alt_ar": "ثلاثة موظفي ضيافة سعوديين خلف طاولة ضيافة هيئة تطوير الأحساء بالقهوة والتمور",
+            "category": "corporate-events",
+            "brands": [
+              "هيئة تطوير الأحساء"
+            ]
+          },
+          {
+            "file": "web/corporate-events/four-servers-al-ahsa-authority-event-wide-msg-31805.webp",
+            "title_ar": "فريق الضيافة السعودية خلال فعالية هيئة تطوير الأحساء",
+            "alt_ar": "أربعة موظفي ضيافة سعوديين في ركن ضيافة هيئة تطوير الأحساء",
+            "category": "corporate-events",
+            "brands": [
+              "هيئة تطوير الأحساء"
+            ]
+          },
+          {
+            "file": "web/corporate-events/al-ahsa-authority-hospitality-station-angle-msg-31806.webp",
+            "title_ar": "ركن الضيافة والقهوة السعودية في فعالية هيئة تطوير الأحساء",
+            "alt_ar": "أربعة موظفي ضيافة سعوديين يقدمون القهوة العربية في فعالية هيئة تطوير الأحساء",
+            "category": "corporate-events",
+            "brands": [
+              "هيئة تطوير الأحساء"
+            ]
+          }
+        ],
+        "private_and_weddings": [
+          {
+            "file": "web/staff/hospitality-team-lined-up-royal-hall-msg-30754.webp",
+            "title_ar": "فريق الضيافة بالزي الموحد في قاعة استقبال رسمية",
+            "alt_ar": "صف من مضيفي القهوة السعودية بالزي الأسود المطرز داخل قاعة فاخرة",
+            "category": "staff",
+            "brands": []
+          },
+          {
+            "file": "web/hospitality-corners/evening-outdoor-tea-dates-hospitality-table-msg-30769.webp",
+            "title_ar": "ركن ضيافة مسائي للشاي والتمور",
+            "alt_ar": "طاولة ضيافة خارجية مسائية تضم أباريق شاي زجاجية وأطباق تمر فاخرة",
+            "category": "hospitality-corners",
+            "brands": []
+          },
+          {
+            "file": "web/hospitality-corners/grand-saudi-hospitality-booth-flags-server-msg-30815.webp",
+            "title_ar": "ركن الضيافة السعودية الملكي المزين بأعلام المملكة وطاقم التقديم الرسمي",
+            "alt_ar": "ركن ضيافة فاخر مزين بأعلام السعودية وأباريق شاي زجاجية ودلال ذهبية",
+            "category": "hospitality-corners",
+            "brands": []
+          }
+        ]
+      }
+    },
+    "portfolio_works": {
+      "route": "/#works & /portfolio/",
+      "keif_equivalent": "أعمالنا (صور حقيقية مع شعارات الجهات كدليل اجتماعي)",
+      "folders": [
+        "web/exhibitions",
+        "web/corporate-events",
+        "web/portfolio",
+        "web/national-events"
+      ],
+      "featured_items": [
+        {
+          "file": "web/corporate-events/corporate-event-palm-dates-table-two-servers-msg-30830.webp",
+          "title_ar": "ضيافة جهات رسمية وشركات بطاولة تمور فاخرة",
+          "alt_ar": "مضيفان خلف طاولة ضيافة بمجسم نخلة تمر وحلويات في مقر رسمي",
+          "category": "corporate-events",
+          "brands": []
+        },
+        {
+          "file": "web/corporate-events/al-ahsa-development-authority-hospitality-team-msg-31802.webp",
+          "title_ar": "تقديم الضيافة السعودية في فعالية هيئة تطوير الأحساء",
+          "alt_ar": "ثلاثة موظفي ضيافة سعوديين خلف طاولة ضيافة هيئة تطوير الأحساء بالقهوة والتمور",
+          "category": "corporate-events",
+          "brands": [
+            "هيئة تطوير الأحساء"
+          ]
+        },
+        {
+          "file": "web/corporate-events/four-servers-al-ahsa-authority-event-wide-msg-31805.webp",
+          "title_ar": "فريق الضيافة السعودية خلال فعالية هيئة تطوير الأحساء",
+          "alt_ar": "أربعة موظفي ضيافة سعوديين في ركن ضيافة هيئة تطوير الأحساء",
+          "category": "corporate-events",
+          "brands": [
+            "هيئة تطوير الأحساء"
+          ]
+        },
+        {
+          "file": "web/corporate-events/al-ahsa-authority-hospitality-station-angle-msg-31806.webp",
+          "title_ar": "ركن الضيافة والقهوة السعودية في فعالية هيئة تطوير الأحساء",
+          "alt_ar": "أربعة موظفي ضيافة سعوديين يقدمون القهوة العربية في فعالية هيئة تطوير الأحساء",
+          "category": "corporate-events",
+          "brands": [
+            "هيئة تطوير الأحساء"
+          ]
+        },
+        {
+          "file": "web/national-events/national-day-six-servers-green-scarves-gold-msg-30827.webp",
+          "title_ar": "فريق طيف الضيافة في فعالية اليوم الوطني السعودي",
+          "alt_ar": "ستة مضيفين بأوشحة اليوم الوطني الخضراء خلف ركن ضيافة ذهبي وأعلام السعودية",
+          "category": "national-events",
+          "brands": []
+        },
+        {
+          "file": "web/national-events/national-day-hospitality-team-gold-booth-wide-msg-30828.webp",
+          "title_ar": "طاقم الضيافة السعودية بأوشحة اليوم الوطني في ركن الضيافة الملكي",
+          "alt_ar": "لقطة واسعة لركن ضيافة اليوم الوطني السعودي مع ستة مضيفين بأوشحة خضراء",
+          "category": "national-events",
+          "brands": []
+        },
+        {
+          "file": "web/portfolio/large-plaza-red-carpet-installation-msg-32645.webp",
+          "title_ar": "تجهيز وفرش الساحة الخارجية بالزل الأحمر الفاخر في قاعات بن سلطان",
+          "alt_ar": "ساحة خارجية واسعة مفروشة بالزل الأحمر المنقوش أمام قاعة احتفالات",
+          "category": "portfolio",
+          "brands": [
+            "قاعات بن سلطان"
+          ]
+        },
+        {
+          "file": "web/corporate-events/saudi-coffee-server-marafiq-corporate-event-msg-31727.webp",
+          "title_ar": "تقديم الضيافة السعودية في فعالية شركة مرافق",
+          "alt_ar": "صباب قهوة سعودي يقدم القهوة العربية والتمور في فعالية رسمية لشركة مرافق",
+          "category": "corporate-events",
+          "brands": [
+            "مرافق"
+          ]
+        },
+        {
+          "file": "web/corporate-events/lavender-carpet-runner-stanchions-entrance-msg-32698.webp",
+          "title_ar": "تجهيز سجاد الخزامى وحواجز الاستقبال لمدخل فعالية الوطنية للإسكان (NHC) ولازورد",
+          "alt_ar": "سجادة ممر الخزامى البنفسجية مع حواجز فضية أمام مدخل فعالية رسمية",
+          "category": "corporate-events",
+          "brands": [
+            "الشركة الوطنية للإسكان (NHC)",
+            "لازورد"
+          ]
+        },
+        {
+          "file": "web/exhibitions/server-silver-dallah-luxury-mall-stores-msg-30799.webp",
+          "title_ar": "ضيافة قهوة سعودية داخل مول فاخر",
+          "alt_ar": "مضيف يحمل صينية دلة فضية وأكواب قهوة داخل مركز تجاري",
+          "category": "exhibitions",
+          "brands": []
+        },
+        {
+          "file": "web/exhibitions/luxury-boutique-hospitality-server-silver-dallah-msg-30823.webp",
+          "title_ar": "تقديم القهوة والضيافة السعودية في بوتيك توم فورد (Tom Ford)",
+          "alt_ar": "مضيف قهوة سعودية داخل بوتيك فاخر خلف طاولة ضيافة بدلة فضية وحلويات",
+          "category": "exhibitions",
+          "brands": [
+            "توم فورد"
+          ]
+        },
+        {
+          "file": "web/exhibitions/caribou-coffee-counter-dallah-dates-cups-msg-30840.webp",
+          "title_ar": "تقديم الضيافة والقهوة السعودية في فعالية كاريبو كوفي (Caribou Coffee)",
+          "alt_ar": "دلة قهوة ذهبية وحامل تمر وأكواب على كاونتر ضيافة في فعالية مقهى",
+          "category": "exhibitions",
+          "brands": [
+            "كاريبو كوفي"
+          ]
+        },
+        {
+          "file": "web/corporate-events/coffee-server-ajdan-corporate-booth-msg-31728.webp",
+          "title_ar": "تقديم القهوة السعودية في فعالية شركة أجدان للتطوير العقاري",
+          "alt_ar": "صباب قهوة سعودي يقف بدلة ذهبية أمام شعار أجدان في ركن ضيافة شركات",
+          "category": "corporate-events",
+          "brands": [
+            "أجدان"
+          ]
+        },
+        {
+          "file": "web/corporate-events/nhc-lazurd-entrance-lavender-carpet-reception-msg-32243.webp",
+          "title_ar": "تجهيز ممر الخزامى واستقبال الضيوف في فعالية الوطنية للإسكان (NHC) ولازورد",
+          "alt_ar": "ممر سجاد الخزامى البنفسجي وحواجز استقبال عند مدخل فعالية NHC ولازورد",
+          "category": "corporate-events",
+          "brands": [
+            "الشركة الوطنية للإسكان (NHC)",
+            "لازورد"
+          ]
+        },
+        {
+          "file": "web/corporate-events/wide-nhc-lazurd-lavender-carpet-walkway-msg-32244.webp",
+          "title_ar": "تجهيز ممر الخزامى ومدخل الاستقبال في فعالية الوطنية للإسكان (NHC) ولازورد",
+          "alt_ar": "لقطة واسعة لممر الخزامى البنفسجي وأعمدة الحواجز أمام مدخل NHC ولازورد",
+          "category": "corporate-events",
+          "brands": [
+            "الشركة الوطنية للإسكان (NHC)",
+            "لازورد"
+          ]
+        },
+        {
+          "file": "web/corporate-events/vertical-lavender-carpet-vip-entrance-msg-32699.webp",
+          "title_ar": "تجهيز ممر كبار الشخصيات بسجاد الخزامى في فعالية الوطنية للإسكان (NHC) ولازورد",
+          "alt_ar": "ممر سجادة الخزامى البنفسجية مع حواجز فضية لمدخل فعالية شركات",
+          "category": "corporate-events",
+          "brands": [
+            "الشركة الوطنية للإسكان (NHC)",
+            "لازورد"
+          ]
+        },
+        {
+          "file": "web/exhibitions/three-servers-wooden-exhibition-hospitality-counter-msg-31753.webp",
+          "title_ar": "فريق الضيافة في ركن معرض خشبي متكامل",
+          "alt_ar": "ثلاثة موظفي ضيافة خلف كاونتر خشبي في معرض مع دلال قهوة عربية وتقديمات",
+          "category": "exhibitions",
+          "brands": []
+        },
+        {
+          "file": "web/corporate-events/alinma-eid-hospitality-table-three-servers-msg-31761.webp",
+          "title_ar": "تقديم الضيافة السعودية في حفل معايدة مصرف الإنماء",
+          "alt_ar": "ثلاثة موظفي ضيافة خلف طاولة القهوة والحلويات في فعالية عيد الإنماء",
+          "category": "corporate-events",
+          "brands": [
+            "مصرف الإنماء"
+          ]
+        },
+        {
+          "file": "web/exhibitions/server-holding-black-dallah-luxury-store-msg-30847.webp",
+          "title_ar": "مضيف قهوة سعودية في بوتيك فاخر",
+          "alt_ar": "مضيف بالزي السعودي يحمل دلة قهوة داخل متجر فاخر",
+          "category": "exhibitions",
+          "brands": []
+        },
+        {
+          "file": "web/exhibitions/sar-exhibition-booth-two-coffee-servers-msg-30835.webp",
+          "title_ar": "تقديم الضيافة السعودية في جناح الخطوط الحديدية السعودية (سار)",
+          "alt_ar": "مضيفا قهوة سعودية داخل جناح معرض لشركة الخطوط الحديدية السعودية",
+          "category": "exhibitions",
+          "brands": [
+            "الخطوط الحديدية السعودية (سار)"
+          ]
+        }
+      ]
+    },
+    "success_partners": {
+      "route": "/#partners",
+      "keif_equivalent": "شركاء النجاح",
+      "folders": [
+        "partners-logos/color-webp",
+        "partners-logos/gold-webp",
+        "partners-logos/white-webp"
+      ],
+      "logos_count": 18
+    },
+    "staff_and_uniforms": {
+      "route": "/diyafa/#qahwajiin & /diyafa/azya/",
+      "keif_equivalent": "الطاقم والزي الرسمي (دقلة، سديرية، زي نسائي)",
+      "folders": [
+        "web/staff",
+        "web/uniforms"
+      ],
+      "featured_items": [
+        {
+          "file": "web/staff/hospitality-team-lined-up-royal-hall-msg-30754.webp",
+          "title_ar": "فريق الضيافة بالزي الموحد في قاعة استقبال رسمية",
+          "alt_ar": "صف من مضيفي القهوة السعودية بالزي الأسود المطرز داخل قاعة فاخرة",
+          "category": "staff",
+          "brands": []
+        },
+        {
+          "file": "web/uniforms/three-staff-grey-daglah-dallah-wall-msg-32711.webp",
+          "title_ar": "طاقم ضيافة بالدقلة الرمادية أمام ركن الدلال",
+          "alt_ar": "ثلاثة من طاقم الضيافة بالزي الرمادي الموحد خلف كاونتر ضيافة بدلال القهوة",
+          "category": "uniforms",
+          "brands": []
+        },
+        {
+          "file": "web/uniforms/twelve-staff-green-vest-gold-trim-msg-32712.webp",
+          "title_ar": "فريق ضيافة متكامل بالزي الأخضر المطرز بالذهبي",
+          "alt_ar": "صف من طاقم الضيافة السعودي بالثوب الأبيض والسديري الأخضر المطرز بالذهبي",
+          "category": "uniforms",
+          "brands": []
+        },
+        {
+          "file": "web/staff/twelve-hospitality-servers-golden-tables-hall-msg-30858.webp",
+          "title_ar": "فريق ضيافة متكامل لاستقبال كبار الضيوف",
+          "alt_ar": "فريق مضيفي ضيافة بالزي الموحد خلف طاولات ذهبية داخل قاعة استقبال",
+          "category": "staff",
+          "brands": []
+        },
+        {
+          "file": "web/staff/hospitality-staff-lineup-golden-tables-reception-msg-30860.webp",
+          "title_ar": "جاهزية فريق الضيافة قبل استقبال الضيوف",
+          "alt_ar": "اصطفاف فريق مضيفي القهوة السعودية خلف طاولات التقديم الذهبية",
+          "category": "staff",
+          "brands": []
+        },
+        {
+          "file": "web/uniforms/two-female-servers-grey-uniforms-trays-msg-30932.webp",
+          "title_ar": "زي ضيافة نسائي موحد باللون الرمادي الأنيق",
+          "alt_ar": "مضيفتان بزي ضيافة موحد رمادي وقفازات بيضاء تحملان صواني الشاي والتقديمات",
+          "category": "uniforms",
+          "brands": []
+        },
+        {
+          "file": "web/uniforms/female-hospitality-staff-grey-uniforms-serving-msg-30935.webp",
+          "title_ar": "طاقم ضيافة نسائي بزي رمادي موحد لتقديم القهوة والحلويات",
+          "alt_ar": "مضيفتان بزي رمادي موحد تحملان صينية كابتشينو ووعاء شوكولاتة في مناسبة",
+          "category": "uniforms",
+          "brands": []
+        },
+        {
+          "file": "web/uniforms/nine-staff-black-daglah-censers-wide-msg-32716.webp",
+          "title_ar": "طاقم ضيافة بالدقلة السوداء والمباخر النحاسية",
+          "alt_ar": "تسعة من طاقم الضيافة بالدقلة السوداء المطرزة بالذهبي يحملون مباخر نحاسية",
+          "category": "uniforms",
+          "brands": []
+        },
+        {
+          "file": "web/uniforms/nine-staff-black-daglah-censers-full-msg-32717.webp",
+          "title_ar": "طاقم ضيافة متكامل بالدقلة السوداء الرسمية",
+          "alt_ar": "فريق ضيافة سعودي بالدقلة السوداء والمباخر أمام العلم السعودي وشعار السيفين والنخلة",
+          "category": "uniforms",
+          "brands": []
+        },
+        {
+          "file": "web/staff/staff-pouring-coffee-outdoor-sweets-table-msg-32719.webp",
+          "title_ar": "صباب ضيافة يقدم المشروبات أمام طاولة الحلويات",
+          "alt_ar": "مباشر ضيافة سعودي يسكب القهوة للضيوف أمام طاولة دلال وحلويات",
+          "category": "staff",
+          "brands": []
+        },
+        {
+          "file": "web/uniforms/embroidered-black-daqlah-uniform-vip-lounge-msg-30824.webp",
+          "title_ar": "زي المضيفين الرسمي (دقلة سوداء مطرزة)",
+          "alt_ar": "مضيف ضيافة يرتدي دقلة سوداء مطرزة بالفضي بجانب دلة ذهبية وفناجين",
+          "category": "uniforms",
+          "brands": []
+        },
+        {
+          "file": "web/uniforms/four-staff-grey-daglah-uniform-msg-32709.webp",
+          "title_ar": "طاقم ضيافة بالزي الموحد الدقلة الرمادية",
+          "alt_ar": "أربعة مباشرين من طاقم الضيافة يرتدون الدقلة الرمادية والشماغ عند مدخل قاعة",
+          "category": "uniforms",
+          "brands": []
+        }
+      ]
+    },
+    "offerings_and_drinks": {
+      "route": "/mashroobat/ & /diyafa/#rukn",
+      "keif_equivalent": "التقديمات والمشروبات والتمور والحلويات وأدوات القهوة",
+      "folders": [
+        "web/drinks",
+        "web/dates-and-sweets",
+        "web/coffee-tools",
+        "web/hospitality-corners"
+      ],
+      "featured_items": [
+        {
+          "file": "web/drinks/six-glass-teapots-warmers-embroidered-staff-msg-30804.webp",
+          "title_ar": "تشكيلة أباريق الشاي والكرك والأعشاب الساخنة",
+          "alt_ar": "ستة أباريق شاي وكرك وأعشاب زجاجية على سخانات أمام فريق ضيافة بالزي المطرز",
+          "category": "drinks",
+          "brands": []
+        },
+        {
+          "file": "web/dates-and-sweets/dates-stands-mini-desserts-thermos-table-msg-30809.webp",
+          "title_ar": "طاولة تمور وحلى وترامس قهوة للمناسبات",
+          "alt_ar": "طاولة ضيافة بيضاء تضم حوامل تمر وصينية أكواب حلى وترامس قهوة",
+          "category": "dates-and-sweets",
+          "brands": []
+        },
+        {
+          "file": "web/dates-and-sweets/wavy-arranged-luxury-stuffed-dates-sweets-tray-msg-30877.webp",
+          "title_ar": "صينية تمور محشوة وحلويات فاخرة بتنسيق فني",
+          "alt_ar": "صينية تمور محشوة ومعمول وحلويات عربية منسقة بصفوف متموجة",
+          "category": "dates-and-sweets",
+          "brands": []
+        },
+        {
+          "file": "web/dates-and-sweets/assorted-arabic-sweets-date-balls-trays-spread-msg-30880.webp",
+          "title_ar": "تشكيلة فاخرة من صواني الحلويات والتمور",
+          "alt_ar": "مجموعة صواني حلويات عربية وكرات تمر وبتيفور وشوكولاتة للضيافة",
+          "category": "dates-and-sweets",
+          "brands": []
+        },
+        {
+          "file": "web/coffee-tools/twelve-golden-dallahs-incense-burner-row-msg-30852.webp",
+          "title_ar": "مجموعة دلال القهوة الذهبية والمبخرة",
+          "alt_ar": "صف دلال قهوة سعودية ذهبية لامعة مع مبخرة ذهبية على طاولة التحضير",
+          "category": "coffee-tools",
+          "brands": []
+        },
+        {
+          "file": "web/coffee-tools/golden-dallah-finjans-pair-incense-burners-msg-30868.webp",
+          "title_ar": "طقم دلة وفناجين ومباخر ذهبية فاخرة",
+          "alt_ar": "دلة قهوة ذهبية ومبخرتان ذهبيتان وصواني فناجين مرتبة على طاولة ضيافة",
+          "category": "coffee-tools",
+          "brands": []
+        },
+        {
+          "file": "web/hospitality-corners/evening-outdoor-tea-dates-hospitality-table-msg-30769.webp",
+          "title_ar": "ركن ضيافة مسائي للشاي والتمور",
+          "alt_ar": "طاولة ضيافة خارجية مسائية تضم أباريق شاي زجاجية وأطباق تمر فاخرة",
+          "category": "hospitality-corners",
+          "brands": []
+        },
+        {
+          "file": "web/hospitality-corners/grand-saudi-hospitality-booth-flags-server-msg-30815.webp",
+          "title_ar": "ركن الضيافة السعودية الملكي المزين بأعلام المملكة وطاقم التقديم الرسمي",
+          "alt_ar": "ركن ضيافة فاخر مزين بأعلام السعودية وأباريق شاي زجاجية ودلال ذهبية",
+          "category": "hospitality-corners",
+          "brands": []
+        },
+        {
+          "file": "web/hospitality-corners/white-table-golden-incense-dates-bottles-msg-30820.webp",
+          "title_ar": "طاولة ضيافة متكاملة بالدلال والمباخر والتمور",
+          "alt_ar": "طاولة ضيافة بيضاء عليها دلال ذهبية ومباخر وحامل تمر وعبوات مشروبات",
+          "category": "hospitality-corners",
+          "brands": []
+        },
+        {
+          "file": "web/hospitality-corners/luxury-gold-hospitality-booth-wide-alt-msg-30875.webp",
+          "title_ar": "ركن الضيافة السعودية الذهبي الفاخر جاهز لاستقبال كبار الشخصيات والضيوف",
+          "alt_ar": "ركن ضيافة ذهبي مضاء بأباريق شاي ودلال قهوة وأطباق تمر",
+          "category": "hospitality-corners",
+          "brands": []
+        },
+        {
+          "file": "web/hospitality-corners/outdoor-sadu-partition-seating-corner-msg-32611.webp",
+          "title_ar": "جلسة وركن شعبي خارجي برواق سدو وإضاءة",
+          "alt_ar": "جلسة شعبية خارجية محاطة برواق سدو مع كنب تراثي وسجاد أحمر وعقود إضاءة",
+          "category": "hospitality-corners",
+          "brands": []
+        },
+        {
+          "file": "web/hospitality-corners/symmetrical-luxury-gold-hospitality-booth-front-msg-30873.webp",
+          "title_ar": "واجهة ركن الضيافة السعودية الفاخر بتجهيز متكامل من التمور والقهوة والشاي",
+          "alt_ar": "واجهة ركن ضيافة ذهبي مضاء مزود بدلال وأباريق شاي وتمور",
+          "category": "hospitality-corners",
+          "brands": []
+        },
+        {
+          "file": "web/hospitality-corners/luxury-gold-hospitality-booth-dallahs-wall-msg-30787.webp",
+          "title_ar": "تصميم وتجهيز ركن الضيافة السعودية الذهبي الفاخر بدلال القهوة وأباريق الشاي",
+          "alt_ar": "بوث وركن ضيافة سعودي ذهبي مضاء يضم دلالاً وأباريق شاي زجاجية",
+          "category": "hospitality-corners",
+          "brands": []
+        },
+        {
+          "file": "web/drinks/modern-hot-beverages-station-glass-teapots-msg-30921.webp",
+          "title_ar": "تشكيلة مشروبات ساخنة في أباريق زجاجية فاخرة",
+          "alt_ar": "أباريق زجاجية بقواعد ذهبية تحتوي على شاي الكرك والزنجبيل والكركديه على طاولة ضيافة",
+          "category": "drinks",
+          "brands": []
+        },
+        {
+          "file": "web/dates-and-sweets/overhead-sweets-pastries-dates-juice-spread-msg-30850.webp",
+          "title_ar": "بوفيه حلويات وتمور ومعجنات وعصائر",
+          "alt_ar": "طاولة ضيافة غنية بصواني الحلويات والتمور والدونات المصغرة وعصير البرتقال",
+          "category": "dates-and-sweets",
+          "brands": []
+        },
+        {
+          "file": "web/hospitality-corners/gold-hospitality-counter-side-angle-teapots-msg-30790.webp",
+          "title_ar": "تفاصيل ركن الضيافة السعودية الذهبي المضاء مع صف أباريق الشاي والدلال",
+          "alt_ar": "زاوية جانبية لركن ضيافة ذهبي عليه أباريق شاي زجاجية ودلال قهوة",
+          "category": "hospitality-corners",
+          "brands": []
+        }
+      ]
+    },
+    "equipment_and_seating": {
+      "route": "/tajhizat/",
+      "keif_equivalent": "الجلسات والكنب والخيام والدفايات والإنارة",
+      "folders": [
+        "web/seating-and-furniture",
+        "web/tents-and-equipment"
+      ],
+      "featured_items": [
+        {
+          "file": "web/seating-and-furniture/luxury-outdoor-banquet-table-clear-chiavari-chairs-msg-31943.webp",
+          "title_ar": "تنسيق طاولة ضيافة وكراسي شيفاري شفافة",
+          "alt_ar": "طاولة عشاء خارجية فاخرة مع كراسي شيفاري شفافة وتنسيقات ورد وأطباق تقديم",
+          "category": "seating-and-furniture",
+          "brands": []
+        },
+        {
+          "file": "web/seating-and-furniture/courtyard-red-royal-carpet-white-chairs-msg-32695.webp",
+          "title_ar": "زل أحمر ملكي مع كراسي ملبسة استرتش أبيض",
+          "alt_ar": "تجهيز ساحة خارجية بالزل الأحمر الملكي وكراسي ملبسة بالاسترتش الأبيض",
+          "category": "seating-and-furniture",
+          "brands": []
+        },
+        {
+          "file": "web/tents-and-equipment/outdoor-bedouin-tent-twin-brass-censers-msg-32682.webp",
+          "title_ar": "خيمة بيت شعر فاخرة بمدخل ومبخرتين نحاسيتين",
+          "alt_ar": "خيمة بيت شعر تراثية مفروشة بالزل الأحمر مع مبخرتين نحاسيتين في المقدمة",
+          "category": "tents-and-equipment",
+          "brands": []
+        },
+        {
+          "file": "web/tents-and-equipment/european-tent-interior-royal-armchairs-msg-32691.webp",
+          "title_ar": "تجهيز داخلي لخيمة أوروبية بكراسي ملكية",
+          "alt_ar": "داخل خيمة أوروبية فاخرة مجهزة بكراسي ملكية وموكيت بيج ومكيفات",
+          "category": "tents-and-equipment",
+          "brands": []
+        },
+        {
+          "file": "web/seating-and-furniture/najdi-garden-round-glass-tables-rustic-chairs-msg-32566.webp",
+          "title_ar": "طاولات زجاجية دائرية وكراسي ريفية بأجواء نجدية",
+          "alt_ar": "طاولات زجاجية دائرية مع كراسي ريفية خشبية في حديقة أمام مبنى نجدي",
+          "category": "seating-and-furniture",
+          "brands": []
+        },
+        {
+          "file": "web/seating-and-furniture/natural-wood-rustic-table-orange-flowers-msg-32571.webp",
+          "title_ar": "طاولة خشبية ريفية مع كراسي خشب وتنسيق ورد",
+          "alt_ar": "طاولة طعام خشبية طبيعية مع كراسي ريفية وتنسيقات ورد برتقالي وأبيض",
+          "category": "seating-and-furniture",
+          "brands": []
+        },
+        {
+          "file": "web/seating-and-furniture/dusk-garden-glass-table-rustic-chairs-tent-msg-32573.webp",
+          "title_ar": "طاولة طعام زجاجية وكراسي ريفية أمام خيمة مسائية",
+          "alt_ar": "طاولة طعام زجاجية وكراسي ريفية على العشب أمام خيمة مضاءة بعقود إنارة دافئة",
+          "category": "seating-and-furniture",
+          "brands": []
+        },
+        {
+          "file": "web/seating-and-furniture/sunny-garden-glass-table-rustic-red-flowers-msg-32575.webp",
+          "title_ar": "مائدة زجاجية وكراسي ريفية بتنسيق ورد أحمر في الحديقة",
+          "alt_ar": "طاولة طعام زجاجية طويلة مع كراسي ريفية وتنسيقات ورد أحمر تحت الأشجار",
+          "category": "seating-and-furniture",
+          "brands": []
+        },
+        {
+          "file": "web/seating-and-furniture/garden-lawn-sadu-and-modern-seating-msg-32634.webp",
+          "title_ar": "تجهيز جلسة حديقة متكاملة بالزل الأحمر والإنارة",
+          "alt_ar": "منظر علوي لجلسة خارجية في حديقة عشبية بكنب سدو وزل أحمر وعقود إنارة",
+          "category": "seating-and-furniture",
+          "brands": []
+        },
+        {
+          "file": "web/seating-and-furniture/night-heritage-seating-lantern-canopy-msg-32647.webp",
+          "title_ar": "جلسة تراثية ليلية فاخرة بإنارة وفوانيس",
+          "alt_ar": "جلسة شعبية ليلية بالزل الأحمر ووسائد السدو مع عقود إنارة وديكور فوانيس",
+          "category": "seating-and-furniture",
+          "brands": []
+        },
+        {
+          "file": "web/seating-and-furniture/royal-gold-white-chairs-red-carpet-msg-32688.webp",
+          "title_ar": "كراسي ملكية بيضاء وذهبية مع الزل الأحمر الملكي",
+          "alt_ar": "تجهيز جلسة كراسي ملكية بإطار ذهبي وطاولات صغيرة فوق زل أحمر ملكي",
+          "category": "seating-and-furniture",
+          "brands": []
+        },
+        {
+          "file": "web/seating-and-furniture/courtyard-royal-chairs-red-carpet-fountain-msg-32690.webp",
+          "title_ar": "تجهيز ساحة خارجية بكراسي ملكية وزل أحمر",
+          "alt_ar": "صفوف كراسي ملكية ذهبية وبيضاء فوق زل أحمر ملكي في فناء خارجي",
+          "category": "seating-and-furniture",
+          "brands": []
+        },
+        {
+          "file": "web/tents-and-equipment/villa-facade-warm-gold-string-lights-msg-32668.webp",
+          "title_ar": "تزيين واجهة منزل بشلالات الإنارة الذهبية",
+          "alt_ar": "واجهة فيلا مزينة بعقود وشلالات الإنارة الذهبية ليلاً للمناسبات",
+          "category": "tents-and-equipment",
+          "brands": []
+        },
+        {
+          "file": "web/tents-and-equipment/outdoor-bedouin-tent-red-carpet-censer-msg-32678.webp",
+          "title_ar": "خيمة بيت شعر خارجية مجهزة بالزل الأحمر والمبخرة",
+          "alt_ar": "تجهيز خيمة بيت شعر شعبية خارجية بزل أحمر وجلسات أرضية ومبخرة نحاسية",
+          "category": "tents-and-equipment",
+          "brands": []
+        },
+        {
+          "file": "web/tents-and-equipment/night-white-european-pyramid-tents-msg-32686.webp",
+          "title_ar": "خيام أوروبية بيضاء مضاءة ومجهزة بالجلسات",
+          "alt_ar": "خيام أوروبية هرمية بيضاء مضاءة ليلاً بعقود الإنارة ومجهزة بالكنب",
+          "category": "tents-and-equipment",
+          "brands": []
+        },
+        {
+          "file": "web/seating-and-furniture/evening-garden-glass-table-lanterns-msg-32549.webp",
+          "title_ar": "مائدة عشاء خارجية زجاجية مع فوانيس إضاءة مسائية",
+          "alt_ar": "طاولة طعام زجاجية طويلة مع كراسي فضية وفوانيس إضاءة في حديقة مسائية",
+          "category": "seating-and-furniture",
+          "brands": []
+        }
+      ]
+    }
+  }
+}

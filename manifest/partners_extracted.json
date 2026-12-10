@@ -1,0 +1,504 @@
+{
+  "total_verified_partners": 35,
+  "partners_with_clean_portfolio_photos": 24,
+  "partners_verified_but_photo_masked": 11,
+  "verified_partners": [
+    {
+      "name_ar": "الشركة الوطنية للإسكان (NHC)",
+      "name_en": "National Housing Company (NHC)",
+      "sector": "التطوير العقاري والإسكان",
+      "confidence": "high",
+      "proof_msg_ids": [
+        32243,
+        32244,
+        32698,
+        32699
+      ],
+      "has_clean_publishable_photo": true,
+      "publishable_files": [
+        "web/corporate-events/nhc-lazurd-entrance-lavender-carpet-reception-msg-32243.webp",
+        "web/corporate-events/wide-nhc-lazurd-lavender-carpet-walkway-msg-32244.webp",
+        "web/corporate-events/lavender-carpet-runner-stanchions-entrance-msg-32698.webp",
+        "web/corporate-events/vertical-lavender-carpet-vip-entrance-msg-32699.webp"
+      ],
+      "needs_unmasked_original_from_ramzi": false
+    },
+    {
+      "name_ar": "لازورد (مشروع/علامة عقارية مع NHC)",
+      "name_en": "LAZURD",
+      "sector": "التطوير العقاري",
+      "confidence": "high",
+      "proof_msg_ids": [
+        32243,
+        32244,
+        32698,
+        32699
+      ],
+      "has_clean_publishable_photo": true,
+      "publishable_files": [
+        "web/corporate-events/nhc-lazurd-entrance-lavender-carpet-reception-msg-32243.webp",
+        "web/corporate-events/wide-nhc-lazurd-lavender-carpet-walkway-msg-32244.webp",
+        "web/corporate-events/lavender-carpet-runner-stanchions-entrance-msg-32698.webp",
+        "web/corporate-events/vertical-lavender-carpet-vip-entrance-msg-32699.webp"
+      ],
+      "needs_unmasked_original_from_ramzi": false
+    },
+    {
+      "name_ar": "الخطوط الحديدية السعودية (سار)",
+      "name_en": "Saudi Arabia Railways (SAR)",
+      "sector": "النقل والسكك الحديدية",
+      "confidence": "high",
+      "proof_msg_ids": [
+        30835,
+        30836,
+        31736
+      ],
+      "has_clean_publishable_photo": true,
+      "publishable_files": [
+        "web/exhibitions/sar-exhibition-booth-two-coffee-servers-msg-30835.webp",
+        "web/exhibitions/saudi-arabia-railways-booth-reception-server-msg-30836.webp"
+      ],
+      "needs_unmasked_original_from_ramzi": true
+    },
+    {
+      "name_ar": "هيئة تطوير الأحساء",
+      "name_en": "Al Ahsa Development Authority",
+      "sector": "حكومي وتطوير مناطقي",
+      "confidence": "high",
+      "proof_msg_ids": [
+        31802,
+        31805,
+        31806
+      ],
+      "has_clean_publishable_photo": true,
+      "publishable_files": [
+        "web/corporate-events/al-ahsa-development-authority-hospitality-team-msg-31802.webp",
+        "web/corporate-events/four-servers-al-ahsa-authority-event-wide-msg-31805.webp",
+        "web/corporate-events/al-ahsa-authority-hospitality-station-angle-msg-31806.webp"
+      ],
+      "needs_unmasked_original_from_ramzi": false
+    },
+    {
+      "name_ar": "أرامكو السعودية — منتدى ومعرض اكتفاء",
+      "name_en": "Saudi Aramco — iktva Forum & Exhibition",
+      "sector": "الطاقة والمعارض الصناعية",
+      "confidence": "high",
+      "proof_msg_ids": [
+        31741,
+        31730
+      ],
+      "has_clean_publishable_photo": true,
+      "publishable_files": [
+        "web/exhibitions/dallah-coffee-dispenser-cups-exhibition-msg-31741.webp"
+      ],
+      "needs_unmasked_original_from_ramzi": true
+    },
+    {
+      "name_ar": "فوت لوكر (Foot Locker)",
+      "name_en": "Foot Locker",
+      "sector": "التجزئة العالمية",
+      "confidence": "high",
+      "proof_msg_ids": [
+        30765,
+        30766
+      ],
+      "has_clean_publishable_photo": true,
+      "publishable_files": [
+        "web/exhibitions/retail-store-hospitality-booth-server-msg-30765.webp",
+        "web/exhibitions/mall-ramadan-hospitality-kiosk-booth-msg-30766.webp"
+      ],
+      "needs_unmasked_original_from_ramzi": false
+    },
+    {
+      "name_ar": "كيليان باريس (Kilian Paris)",
+      "name_en": "Kilian Paris",
+      "sector": "العطور والرفاهية",
+      "confidence": "high",
+      "proof_msg_ids": [
+        30797,
+        30798
+      ],
+      "has_clean_publishable_photo": true,
+      "publishable_files": [
+        "web/staff/server-pouring-coffee-golden-dallah-cups-msg-30797.webp",
+        "web/staff/server-pouring-dallah-boutique-event-msg-30798.webp"
+      ],
+      "needs_unmasked_original_from_ramzi": false
+    },
+    {
+      "name_ar": "مجموعة تداول السعودية",
+      "name_en": "Saudi Tadawul Group",
+      "sector": "السوق المالية والبنوك",
+      "confidence": "high",
+      "proof_msg_ids": [
+        31734,
+        31759
+      ],
+      "has_clean_publishable_photo": true,
+      "publishable_files": [
+        "web/exhibitions/saudi-tadawul-group-exhibition-hospitality-msg-31734.webp"
+      ],
+      "needs_unmasked_original_from_ramzi": true
+    },
+    {
+      "name_ar": "مصرف الإنماء",
+      "name_en": "Alinma Bank",
+      "sector": "البنوك والخدمات المالية",
+      "confidence": "high",
+      "proof_msg_ids": [
+        31761,
+        31760
+      ],
+      "has_clean_publishable_photo": true,
+      "publishable_files": [
+        "web/corporate-events/alinma-eid-hospitality-table-three-servers-msg-31761.webp",
+        "web/corporate-events/alinma-eid-corporate-reception-servers-msg-31760.webp"
+      ],
+      "needs_unmasked_original_from_ramzi": false
+    },
+    {
+      "name_ar": "أجدان للتطوير العقاري",
+      "name_en": "AJDAN",
+      "sector": "التطوير العقاري",
+      "confidence": "high",
+      "proof_msg_ids": [
+        31728
+      ],
+      "has_clean_publishable_photo": true,
+      "publishable_files": [
+        "web/corporate-events/coffee-server-ajdan-corporate-booth-msg-31728.webp"
+      ],
+      "needs_unmasked_original_from_ramzi": false
+    },
+    {
+      "name_ar": "اتحاد الغرف السعودية",
+      "name_en": "Federation of Saudi Chambers",
+      "sector": "حكومي وغرف تجارية",
+      "confidence": "high",
+      "proof_msg_ids": [
+        32499
+      ],
+      "has_clean_publishable_photo": true,
+      "publishable_files": [
+        "web/corporate-events/white-leather-vip-sofa-set-glass-table-msg-32499.webp"
+      ],
+      "needs_unmasked_original_from_ramzi": false
+    },
+    {
+      "name_ar": "الصناعات الكيميائية الأساسية (BCI)",
+      "name_en": "Basic Chemical Industries (BCI)",
+      "sector": "الصناعات الكيميائية",
+      "confidence": "high",
+      "proof_msg_ids": [
+        31758
+      ],
+      "has_clean_publishable_photo": true,
+      "publishable_files": [
+        "web/exhibitions/bci-exhibition-booth-saudi-coffee-service-msg-31758.webp"
+      ],
+      "needs_unmasked_original_from_ramzi": false
+    },
+    {
+      "name_ar": "الفنار (alfanar)",
+      "name_en": "alfanar",
+      "sector": "الصناعة والطاقة والكهرباء",
+      "confidence": "high",
+      "proof_msg_ids": [
+        32501
+      ],
+      "has_clean_publishable_photo": true,
+      "publishable_files": [
+        "web/exhibitions/modern-white-lounge-chairs-exhibition-booth-msg-32501.webp"
+      ],
+      "needs_unmasked_original_from_ramzi": false
+    },
+    {
+      "name_ar": "الهاجري لما وراء البحار",
+      "name_en": "Al-Hajry Overseas",
+      "sector": "المقاولات والخدمات الصناعية",
+      "confidence": "high",
+      "proof_msg_ids": [
+        31731
+      ],
+      "has_clean_publishable_photo": true,
+      "publishable_files": [
+        "web/corporate-events/coffee-server-corporate-showroom-counter-msg-31731.webp"
+      ],
+      "needs_unmasked_original_from_ramzi": false
+    },
+    {
+      "name_ar": "تريليوم لتقنيات التدفق",
+      "name_en": "Trillium Flow Technologies",
+      "sector": "الطاقة والهندسة",
+      "confidence": "high",
+      "proof_msg_ids": [
+        32587
+      ],
+      "has_clean_publishable_photo": true,
+      "publishable_files": [
+        "web/corporate-events/industrial-hall-cocktail-tables-setup-crew-msg-32587.webp"
+      ],
+      "needs_unmasked_original_from_ramzi": false
+    },
+    {
+      "name_ar": "توم فورد (Tom Ford)",
+      "name_en": "Tom Ford",
+      "sector": "العطور والأزياء الفاخرة",
+      "confidence": "high",
+      "proof_msg_ids": [
+        30823
+      ],
+      "has_clean_publishable_photo": true,
+      "publishable_files": [
+        "web/exhibitions/luxury-boutique-hospitality-server-silver-dallah-msg-30823.webp"
+      ],
+      "needs_unmasked_original_from_ramzi": false
+    },
+    {
+      "name_ar": "حلويات روز",
+      "name_en": "Rose Confectionery",
+      "sector": "الأغذية والحلويات",
+      "confidence": "high",
+      "proof_msg_ids": [
+        30800
+      ],
+      "has_clean_publishable_photo": true,
+      "publishable_files": [
+        "web/staff/server-tray-coffee-bottles-boutique-msg-30800.webp"
+      ],
+      "needs_unmasked_original_from_ramzi": false
+    },
+    {
+      "name_ar": "قاعات بن سلطان",
+      "name_en": "Bin Sultan Halls",
+      "sector": "القاعات والضيافة",
+      "confidence": "high",
+      "proof_msg_ids": [
+        32645
+      ],
+      "has_clean_publishable_photo": true,
+      "publishable_files": [
+        "web/portfolio/large-plaza-red-carpet-installation-msg-32645.webp"
+      ],
+      "needs_unmasked_original_from_ramzi": false
+    },
+    {
+      "name_ar": "كاريبو كوفي (Caribou Coffee)",
+      "name_en": "Caribou Coffee",
+      "sector": "المقاهي والضيافة",
+      "confidence": "high",
+      "proof_msg_ids": [
+        30840
+      ],
+      "has_clean_publishable_photo": true,
+      "publishable_files": [
+        "web/exhibitions/caribou-coffee-counter-dallah-dates-cups-msg-30840.webp"
+      ],
+      "needs_unmasked_original_from_ramzi": false
+    },
+    {
+      "name_ar": "مجموعة القريان",
+      "name_en": "Al Qaryan Group",
+      "sector": "الصناعة والتجارة",
+      "confidence": "high",
+      "proof_msg_ids": [
+        31757
+      ],
+      "has_clean_publishable_photo": true,
+      "publishable_files": [
+        "web/exhibitions/al-qaryan-group-exhibition-coffee-booth-msg-31757.webp"
+      ],
+      "needs_unmasked_original_from_ramzi": false
+    },
+    {
+      "name_ar": "مختبرات البرج الطبية",
+      "name_en": "Al Borg Diagnostics",
+      "sector": "الرعاية الصحية",
+      "confidence": "high",
+      "proof_msg_ids": [
+        30864
+      ],
+      "has_clean_publishable_photo": true,
+      "publishable_files": [
+        "web/corporate-events/traditional-sadu-table-coffee-incense-server-msg-30864.webp"
+      ],
+      "needs_unmasked_original_from_ramzi": false
+    },
+    {
+      "name_ar": "مرافق (MARAFIQ)",
+      "name_en": "MARAFIQ",
+      "sector": "الطاقة والمرافق",
+      "confidence": "high",
+      "proof_msg_ids": [
+        31727
+      ],
+      "has_clean_publishable_photo": true,
+      "publishable_files": [
+        "web/corporate-events/saudi-coffee-server-marafiq-corporate-event-msg-31727.webp"
+      ],
+      "needs_unmasked_original_from_ramzi": false
+    },
+    {
+      "name_ar": "نمق (Namaq)",
+      "name_en": "Namaq",
+      "sector": "الشركات والفعاليات",
+      "confidence": "high",
+      "proof_msg_ids": [
+        31756
+      ],
+      "has_clean_publishable_photo": true,
+      "publishable_files": [
+        "web/corporate-events/saudi-coffee-server-eid-corporate-event-msg-31756.webp"
+      ],
+      "needs_unmasked_original_from_ramzi": false
+    },
+    {
+      "name_ar": "ولفكران (WOLFFKRAN)",
+      "name_en": "WOLFFKRAN",
+      "sector": "المعدات والإنشاءات",
+      "confidence": "high",
+      "proof_msg_ids": [
+        31762
+      ],
+      "has_clean_publishable_photo": true,
+      "publishable_files": [
+        "web/exhibitions/electric-dallah-gold-pots-exhibition-counter-msg-31762.webp"
+      ],
+      "needs_unmasked_original_from_ramzi": false
+    },
+    {
+      "name_ar": "بيك أب برجر (Pickup Burger)",
+      "name_en": "Pickup Burger",
+      "sector": "المطاعم",
+      "confidence": "high",
+      "proof_msg_ids": [
+        30801,
+        30810
+      ],
+      "has_clean_publishable_photo": false,
+      "publishable_files": [],
+      "needs_unmasked_original_from_ramzi": true
+    },
+    {
+      "name_ar": "أديس القابضة (ADES)",
+      "name_en": "ADES",
+      "sector": "الطاقة والحفر",
+      "confidence": "high",
+      "proof_msg_ids": [
+        31733
+      ],
+      "has_clean_publishable_photo": false,
+      "publishable_files": [],
+      "needs_unmasked_original_from_ramzi": true
+    },
+    {
+      "name_ar": "أسري — الشركة العربية لبناء وإصلاح السفن",
+      "name_en": "ASRY",
+      "sector": "الصناعات البحرية",
+      "confidence": "high",
+      "proof_msg_ids": [
+        31751
+      ],
+      "has_clean_publishable_photo": false,
+      "publishable_files": [],
+      "needs_unmasked_original_from_ramzi": true
+    },
+    {
+      "name_ar": "جامعة الملك فهد للبترول والمعادن (KFUPM)",
+      "name_en": "King Fahd University of Petroleum & Minerals (KFUPM)",
+      "sector": "التعليم العالي",
+      "confidence": "high",
+      "proof_msg_ids": [
+        31759
+      ],
+      "has_clean_publishable_photo": false,
+      "publishable_files": [],
+      "needs_unmasked_original_from_ramzi": true
+    },
+    {
+      "name_ar": "روشن (ROSHN)",
+      "name_en": "ROSHN",
+      "sector": "التطوير العقاري",
+      "confidence": "high",
+      "proof_msg_ids": [
+        31754
+      ],
+      "has_clean_publishable_photo": false,
+      "publishable_files": [],
+      "needs_unmasked_original_from_ramzi": true
+    },
+    {
+      "name_ar": "سامي للإلكترونيات المتقدمة (SAMI)",
+      "name_en": "SAMI Advanced Electronics",
+      "sector": "الصناعات الدفاعية والتقنية",
+      "confidence": "high",
+      "proof_msg_ids": [
+        31730
+      ],
+      "has_clean_publishable_photo": false,
+      "publishable_files": [],
+      "needs_unmasked_original_from_ramzi": true
+    },
+    {
+      "name_ar": "سيل — الأعمال البحرية للخدمات البيئية",
+      "name_en": "SAIL Marine Operations",
+      "sector": "الخدمات البحرية والبيئية",
+      "confidence": "high",
+      "proof_msg_ids": [
+        31729
+      ],
+      "has_clean_publishable_photo": false,
+      "publishable_files": [],
+      "needs_unmasked_original_from_ramzi": true
+    },
+    {
+      "name_ar": "شركة النهدي الطبية",
+      "name_en": "Nahdi Medical Company",
+      "sector": "الرعاية الصحية والصيدليات",
+      "confidence": "high",
+      "proof_msg_ids": [
+        32159
+      ],
+      "has_clean_publishable_photo": false,
+      "publishable_files": [],
+      "needs_unmasked_original_from_ramzi": true
+    },
+    {
+      "name_ar": "شركة علي زيد القريشي وإخوانه",
+      "name_en": "Ali Zaid Al Quraishi & Brothers",
+      "sector": "المجموعات التجارية",
+      "confidence": "high",
+      "proof_msg_ids": [
+        31735
+      ],
+      "has_clean_publishable_photo": false,
+      "publishable_files": [],
+      "needs_unmasked_original_from_ramzi": true
+    },
+    {
+      "name_ar": "صناع الخليج",
+      "name_en": "GULF MAKERS",
+      "sector": "البناء والتصنيع",
+      "confidence": "high",
+      "proof_msg_ids": [
+        31732
+      ],
+      "has_clean_publishable_photo": false,
+      "publishable_files": [],
+      "needs_unmasked_original_from_ramzi": true
+    },
+    {
+      "name_ar": "ودي ستورز (Wadi Stores)",
+      "name_en": "Wadi Stores",
+      "sector": "التجزئة",
+      "confidence": "medium",
+      "proof_msg_ids": [
+        30796
+      ],
+      "has_clean_publishable_photo": false,
+      "publishable_files": [],
+      "needs_unmasked_original_from_ramzi": true
+    }
+  ],
+  "needs_confirmation_with_ramzi_competitor_watermark": []
+}
